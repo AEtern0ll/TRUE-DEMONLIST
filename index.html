@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>AEtern0ll Demonlist</title>
+        <style>
+           .korobka { display: flex; justify-content: center; gap: 110px; }
+           .korobka2 { display: flex; justify-content: center; gap: 70px; }
+           .button { background: linear-gradient(to right, rgb(66, 66, 235), rgb(223, 73, 73)); color: white; padding: 45px; border-radius: 15px; font-size: 50px; transition: 0.7s; margin-top: 10px; border: 2px solid red; box-shadow: 0 0 15px red; cursor: pointer; }
+           .button2 { background-image: url(https://cdn.shazoo.ru/642359_nU9zhLo_forums.jpg); padding: 40px; border-radius: 12px; color: white; font-size: 52px; transition: 0.4s; margin-top: 10px; border: 2px solid purple; box-shadow: 0 0 25px purple; cursor: pointer; }
+           .button3 { background-image: url(https://www.ferra.ru/imgs/2022/09/25/03/5599115/739710fd61b3c6425096bfe07cb1e2a39b2e043b.webp); padding: 40px; border-radius: 12px; color: white; font-size: 52px; transition: 0.4s; margin-top: 10px; border: 2px solid red; box-shadow: 0 0 25px red; cursor: pointer; }
+           .button4 { background-image: url(https://www.trickyenough.com/wp-content/uploads/2023/07/twitter-becomes-x-64be7fa216800-sej-1024x763.jpg); padding: 40px; border-radius: 12px; color: white; font-size: 52px; transition: 0.4s ease; margin-top: 10px; border: 2px solid green; box-shadow: 0 0 25px green; cursor: pointer; }
+           .button:hover { transform: scale(1.2); box-shadow: 0 0 20px white; border: 2px solid white; }
+           .button2:hover {transform: scale(1.1); box-shadow: 0 0 20px white; border: 2px solid white; }
+           .button3:hover {transform: scale(1.1); box-shadow: 0 0 20px white; border: 2px solid white; }
+           .button4:hover {transform: scale(1.1); box-shadow: 0 0 20px white; border: 2px solid white; }
+           .body { background-image: url(ton.png), linear-gradient(to right, rgb(0, 10, 100), rgb(99, 0, 0)); background-repeat: repeat; background-size: 50px, cover; transition: 0.5s; }
+           .gradient1 { background: linear-gradient(to right, rgb(0, 27, 61), rgb(10, 72, 97)); }
+           .gradient2 { background: linear-gradient(to right, rgb(0, 10, 100), rgb(99, 0, 0)); }
+           .gradient3 { background: linear-gradient(to right, rgb(0, 0, 0), rgb(87, 86, 86)); }
+           .gradient4 { background: linear-gradient(to right, rgb(0, 1, 53), rgb(66, 0, 92)); }
+           .gradient5 { background: linear-gradient(to right, rgb(58, 0, 27), rgb(92, 1, 1)); }
+           .gradient6 { background: linear-gradient(to right, rgb(47, 3, 65), rgb(99, 1, 74)); }
+           
+           .body.gradient1 .button { background: linear-gradient(to right, rgb(4, 4, 126), rgb(73, 88, 223)); color: white; padding: 45px; border-radius: 15px; font-size: 50px; transition: 0.7s; margin-top: 10px; border: 2px solid cyan; box-shadow: 0 0 15px cyan; cursor: pointer; }
+           .body.gradient2 .button { background: linear-gradient(to right, rgb(66, 66, 235), rgb(223, 73, 73)); color: white; padding: 45px; border-radius: 15px; font-size: 50px; transition: 0.7s; margin-top: 10px; border: 2px solid red; box-shadow: 0 0 15px red; cursor: pointer; }
+           .body.gradient3 .button { background: linear-gradient(to right, rgb(0, 0, 0), rgb(136, 136, 136)); color: white; padding: 45px; border-radius: 15px; font-size: 50px; transition: 0.7s; margin-top: 10px; border: 2px solid white; box-shadow: 0 0 15px white; cursor: pointer; }
+           .body.gradient4 .button { background: linear-gradient(to right, rgb(4, 4, 126), rgb(101, 9, 109)); color: white; padding: 45px; border-radius: 15px; font-size: 50px; transition: 0.7s; margin-top: 10px; border: 2px solid purple; box-shadow: 0 0 15px purple; cursor: pointer; }
+           .body.gradient5 .button { background: linear-gradient(to right, rgb(126, 4, 61), rgb(143, 25, 25)); color: white; padding: 45px; border-radius: 15px; font-size: 50px; transition: 0.7s; margin-top: 10px; border: 2px solid rgb(255, 0, 157); box-shadow: 0 0 15px rgb(255, 0, 106); cursor: pointer; }
+           .body.gradient6 .button { background: linear-gradient(to right, rgb(129, 6, 47), rgb(173, 36, 112)); color: white; padding: 45px; border-radius: 15px; font-size: 50px; transition: 0.7s; margin-top: 10px; border: 2px solid rgb(255, 0, 55); box-shadow: 0 0 15px rgb(255, 0, 85); cursor: pointer; }
+
+           .body.gradient2 .div2 { border-radius: 15px; border: 3px solid cyan; background: black; box-shadow: 0 0 40px cyan; width: 800px; height: 300px; margin-top: 30px; transition: 0.4s; position: absolute; right: 90px; top: 115%; cursor: pointer; }
+           .body.gradient2 .div2 { border-radius: 15px; border: 3px solid blue; background: black; box-shadow: 0 0 40px blue; width: 800px; height: 300px; margin-top: 30px; transition: 0.4s; position: absolute; right: 90px; top: 115%; cursor: pointer; }
+           .body.gradient3 .div2 { border-radius: 15px; border: 3px solid gray; background: black; box-shadow: 0 0 40px gray; width: 800px; height: 300px; margin-top: 30px; transition: 0.4s; position: absolute; right: 90px; top: 115%; cursor: pointer; }
+           .body.gradient4 .div2 { border-radius: 15px; border: 3px solid purple; background: black; box-shadow: 0 0 40px purple; width: 800px; height: 300px; margin-top: 30px; transition: 0.4s; position: absolute; right: 90px; top: 115%; cursor: pointer; }
+           .body.gradient5 .div2 { border-radius: 15px; border: 3px solid rgb(165, 3, 70); background: black; box-shadow: 0 0 40px rgb(161, 11, 73); width: 800px; height: 300px; margin-top: 30px; transition: 0.4s; position: absolute; right: 90px; top: 115%; cursor: pointer; }
+           .body.gradient6 .div2 { border-radius: 15px; border: 3px solid rgb(150, 5, 49); background: black; box-shadow: 0 0 40px rgb(150, 11, 76); width: 800px; height: 300px; margin-top: 30px; transition: 0.4s; position: absolute; right: 90px; top: 115%; cursor: pointer; }
+
+
+           .body.gradient1 .div3 { border-radius: 15px; border: 3px solid blue; background: black; box-shadow: 0 0 40px blue; width: 400px; margin-left: 60px; transition: 0.4s; margin-top: 60px; cursor: pointer; }
+           .body.gradient2 .div3 { border-radius: 15px; border: 3px solid purple; background: black; box-shadow: 0 0 40px purple; width: 400px; margin-left: 60px; transition: 0.4s; margin-top: 60px; cursor: pointer; }
+           .body.gradient3 .div3 { border-radius: 15px; border: 3px solid gray; background: black; box-shadow: 0 0 40px gray; width: 400px; margin-left: 60px; transition: 0.4s; margin-top: 60px; cursor: pointer; }
+           .body.gradient4 .div3 { border-radius: 15px; border: 3px solid purple; background: black; box-shadow: 0 0 40px purple; width: 400px; margin-left: 60px; transition: 0.4s; margin-top: 60px; cursor: pointer; }
+           .body.gradient5 .div3 { border-radius: 15px; border: 3px solid rgb(151, 30, 91); background: black; box-shadow: 0 0 40px rgb(155, 10, 70); width: 400px; margin-left: 60px; transition: 0.4s; margin-top: 60px; cursor: pointer; }
+           .body.gradient6 .div3 { border-radius: 15px; border: 3px solid rgb(128, 0, 64); background: black; box-shadow: 0 0 40px rgb(128, 0, 43); width: 400px; margin-left: 60px; transition: 0.4s; margin-top: 60px; cursor: pointer; }
+
+           .body.gradient1 .border { border: none; height: 2px; width: 70%; background: linear-gradient(to right, rgb(4, 4, 126), rgb(73, 88, 223)); margin: 40px auto; margin-bottom: 0px; }
+           .body.gradient2 .border { border: none; height: 2px; width: 70%; background: linear-gradient(to right, transparent, red, blue, transparent); margin: 40px auto; margin-bottom: 0px; }
+           .body.gradient3 .border { border: none; height: 2px; width: 70%; background: linear-gradient(to right, rgb(0, 0, 0), rgb(146, 146, 146)); margin: 40px auto; margin-bottom: 0px; }
+           .body.gradient4 .border { border: none; height: 2px; width: 70%; background: linear-gradient(to right, rgb(95, 13, 77), rgb(55, 0, 255)); margin: 40px auto; margin-bottom: 0px; }
+           .body.gradient5 .border { border: none; height: 2px; width: 70%; background: linear-gradient(to right, rgb(126, 23, 71), rgb(160, 41, 41)); margin: 40px auto; margin-bottom: 0px; }
+           .body.gradient6 .border { border: none; height: 2px; width: 70%; background: linear-gradient(to right, rgb(102, 22, 55), rgb(175, 36, 145)); margin: 40px auto; margin-bottom: 0px; }
+
+           .text { text-align: center; font-size: 120px; margin-bottom: 0px; background: linear-gradient(to right, blue, red); color: transparent; background-clip: text; transition: 0.4s; margin-top: 5px; }
+           .text2 { text-align: center; font-size: 100px; margin-bottom: 0px; color: gold; text-shadow: 0 0 25px gold; transition: 0.4s; margin-top: 20px; }
+           .text:hover { color: white; text-shadow: 0 0 20px white; }
+           .text2:hover { color: white; text-shadow: 0 0 20px white; }
+           .div3 { border-radius: 15px; border: 3px solid purple; background: black; box-shadow: 0 0 40px purple; width: 400px; margin-left: 60px; transition: 0.4s; margin-top: 60px; cursor: pointer; }
+            .div3:hover { transform: scale(1.1); box-shadow: 0 0 40px white; border: 2px solid white; }
+           .div2 { border-radius: 15px; border: 3px solid blue; background: black; box-shadow: 0 0 40px blue; width: 800px; height: 300px; margin-top: 30px; transition: 0.4s; position: absolute; right: 90px; top: 115%; cursor: pointer; }
+            .div2:hover { transform: scale(1.1); box-shadow: 0 0 40px white; border: 2px solid white; }
+            .ul { font-size: 35px; color: white; text-shadow: 0 0 20px white; }
+            .title1 { color: white; font-size: 60px; text-align: center; text-shadow: 0 0 20px white; margin-bottom: 0px; margin-top: 0px; }
+            .desc2 { font-size: 40px; text-align: center; color: white; text-shadow: 0 0 20px white; margin-top: 0px; }
+            .socials { color: red; text-align: center; font-size: 100px; text-shadow: 0 0 30px red; margin-top: 10px; margin-bottom: 15px; transition: 0.4s }
+            .socials:hover { color: white; text-shadow: 0 0 20px white; }
+            .bgbutton { position: fixed; bottom: 20px; right: 40px; background-color: rgb(153, 0, 0); color: white; border: 2px solid red; border-radius: 15px; padding: 15px; font-size: 40px; box-shadow: 0 0 20px red; transition: 0.5s; cursor: pointer; }
+            .bgbutton:hover { transform: scale(1.2); background: white; border: 2px solid white; color: black; box-shadow: 0 0 20px white; }
+            .border { border: none; height: 2px; width: 70%; background: linear-gradient(to right, transparent, red, blue, transparent); margin: 40px auto; margin-bottom: 0px; }
+        </style>
+    </head>
+    <body class="body">
+   <h1 class="text text:hover">AEtern0ll List</h1>
+   <p style="color: red; text-align: center; font-size: 80px; text-shadow: 0 0 30px red; margin-top: 0px; margin-top: 0px; margin-bottom: 10px;">Welcome to the best demonlist in the game</p>
+   <div class="korobka">
+    <a href="leaderboard.html" target="_blank">
+    <button class="button hover">Leaderboard</button>
+    </a>
+    <a href="demonlist.html" target="_blank">
+    <button class="button hover">Demonlist</button>
+    </a>
+    <a href="ai2.html" target="_blank">
+    <button class="button hover">Aetern0ll.AI</button>
+    </a>
+    </div>
+<h1 class="text2 text2 hover">Site information:</h1>
+<p style="color: white; text-align: center; font-size: 40px; text-shadow: 0 0 20px white; margin-top: 7px; margin-bottom: 7px;">This site was made in 2026 by AEtern0llTeam</p>
+<p style="color: white; text-align: center; font-size: 40px; text-shadow: 0 0 20px white; margin-top: 7px; margin-bottom: 3px;">Additional help: Bro0nz</p>
+
+<h1 class="socials socials:hover">Our socials:</h1>
+<div class="korobka2">
+    <a href="leaderboard.html" target="_blank">
+    <button class="button2 hover">👾  Discord</button>
+    </a>
+
+<a href="https://www.youtube.com/@aeterter" target="_blank">
+    <button class="button3 hover">🎥  Youtube</button>
+    </a>
+
+<a href="" target="_blank">
+    <button class="button4 hover">☠ Twitter</button>
+    </a>
+
+</div>
+
+<div class="div3 div3:hover">
+            <h1 class="title1">Our advantages:</h1>
+            <ul class="ul">
+                <li>Good design</li>
+                <li>correct ranking</li>
+                <li>Ai integration</li>
+                <li>Official</li>
+                <li>Free to use</li>
+            </ul>
+        </div>
+
+        <div class="div2 div2:hover">
+            <h1 class="title1 title1:hover">About us:</h1>
+            <p class="desc2">This list was created by AEtern0ll team in 2026.<br>
+                 It was created to replace other overglazed lists <br> (pointercrate, global list) that have a lot of mistakes like bad ranking, useless features etc.</p>
+        </div>
+
+
+<hr class="border">
+<h1 style="text-align: center; color: red; font-size: 90px; text-shadow: 0 0 30px red; margin-top: 0px; margin-bottom: 15px;">Thank you for visiting our site 💖</h1>
+<p style="text-align:center; font-size: 22px; color: white; margin-top: 10px; margin-bottom: 10px;">© 2026 <strong>AEtern0llList.com</strong> Developed by:<strong>AEtern0ll</strong></p>
+    
+<button onclick="changeBackground()" class="bgbutton bgbutton:hover">Change color</button>
+
+<script>
+let gradients = ["gradient1", "gradient2", "gradient3", "gradient4", "gradient5", "gradient6"];
+
+let current = 0;
+
+function changeBackground() {
+    current++;
+
+    if (current >= gradients.length) {
+        current = 0;
+    }
+
+    document.body.className = "body " + gradients[current];
+}
+</script>
+</body> 
+</html>
